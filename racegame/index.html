@@ -10,7 +10,7 @@
   body {
     margin: 0; min-height: 100vh; color: #eaf6ff;
     font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", system-ui, sans-serif;
-    background: linear-gradient(180deg, #0a2e46 0%, #0d4a66 55%, #0a6a8a 100%);
+    background: radial-gradient(ellipse at top, #164c62, #0a1824 68%);
     display: flex; flex-direction: column; align-items: center;
   }
   header { text-align: center; padding: 12px 16px 2px; }
@@ -27,7 +27,7 @@
   }
   canvas { display: block; width: 100%; height: 100%; background: #000; outline: none; }
   #status { min-height: 1.4em; text-align: center; opacity: .85; font-size: 13px; }
-  .bar { display: flex; gap: 10px; justify-content: center; margin: 8px 0 4px; }
+  .bar { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin: 8px 0 4px; }
   button {
     cursor: pointer; border: 1px solid rgba(255,255,255,.35); color: #eaf6ff;
     background: rgba(255,255,255,.12); border-radius: 999px; padding: 8px 18px; font-size: 14px;
@@ -73,8 +73,8 @@
   </header>
 <header>
   <h1>ARC FLOW DRIFT</h1>
-  <p>C++ / SDL2 / WebAssembly — ブラウザでそのまま遊べます。画面をクリックしてから操作してください。</p>
-  <p style="margin-top:2px; font-size:11.5px; letter-spacing:.18em; opacity:.65;">BUILD 2026-10-31 · AI DRIFT</p>
+  <p>走行順位とドリフトで競う、新しいレース体験。</p>
+  <p style="margin-top:4px; font-size:11px; letter-spacing:.18em; color:#ffbd7b;">RACE POINTS + DRIFT POINTS</p>
 </header>
 
 <div id="wrap">
@@ -88,6 +88,7 @@
 </div>
 
 <div class="howto">
+  <b>勝敗</b>　走行順位に応じた 100 / 80 / 60 / 40 点と、ドリフトスコア順位に応じた最大 30 点の合計で競います。同点なら走行順位が優先されます。<br>
   <b>操作</b><br>
   W / ↑：アクセル　S / ↓：ブレーキ　A・D：ステアリング<br>
   ドリフト：Space（または Shift / Ctrl）を押しながら A・D ／ 矢印キーを右スティック代わりに使うツインスティック方式も可<br>
@@ -106,7 +107,7 @@
     // バージョンごとに JS / WASM / data を揃え、古いページのキャッシュと混在させない。
     locateFile: function (file, prefix) {
       if (file === 'racegame.wasm' || file === 'racegame.data') {
-        return 'revisions/20261106-arc-flow/' + file;
+        return 'revisions/20261106-overall/' + file;
       }
       return prefix + file;
     },
@@ -158,7 +159,7 @@
     });
   })();
 </script>
-<script async src="revisions/20261106-arc-flow/racegame.js"></script>
+<script async src="revisions/20261106-overall/racegame.js"></script>
 <script>
 // 音声の状態表示。自動再生制限の解除 (クリック・キー・タッチ・パッドで
 // AudioContext を再開) とタブ切替時の一時停止はゲーム本体 (audio.cpp) が
