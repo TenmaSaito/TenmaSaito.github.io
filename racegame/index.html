@@ -96,6 +96,7 @@
   ゲームパッド対応：左スティック＝ステア、右スティック＝ドリフト、B / LB / RB＝ドリフト、RT / LT＝アクセル / ブレーキ（ブラウザではパッドのボタンを一度押すと認識されます）<br>
   車種（BALANCE / DRIFT / SPEED）はレース前の設定画面で選択できます<br>
   C：カメラ（CHASE / CLOSE / FAR / DRIVER）　P：一時停止　F：全画面（切替）<br>
+  ポーズ中は ↑↓／左スティックで項目を選び、Enter／A で決定。音量は ←→／左スティックで調整できます<br>
   タイトル画面で Enter / クリック / パッド START → 設定画面（コース・昼夜・車種・周回数・対戦相手の数・AI の強さ）。規定の周回でゴールするとリザルト画面になり、Enter でタイトルへ戻ります（R でもう一度）
 </div>
 <p class="credit">音源：<a href="https://soundeffect-lab.info/" target="_blank" rel="noopener">効果音ラボ</a></p>
@@ -107,7 +108,7 @@
     // バージョンごとに JS / WASM / data を揃え、古いページのキャッシュと混在させない。
     locateFile: function (file, prefix) {
       if (file === 'racegame.wasm' || file === 'racegame.data') {
-        return 'revisions/20261106-simple-controls/' + file;
+        return 'revisions/20261106-pause-menu/' + file;
       }
       return prefix + file;
     },
@@ -159,7 +160,7 @@
     });
   })();
 </script>
-<script async src="revisions/20261106-simple-controls/racegame.js"></script>
+<script async src="revisions/20261106-pause-menu/racegame.js"></script>
 <script>
 // 音声の状態表示。自動再生制限の解除 (クリック・キー・タッチ・パッドで
 // AudioContext を再開) とタブ切替時の一時停止はゲーム本体 (audio.cpp) が
