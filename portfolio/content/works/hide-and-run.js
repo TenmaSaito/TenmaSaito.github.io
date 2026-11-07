@@ -61,7 +61,7 @@ window.AQUART_CONTENT.gamesById["hide-and-run"] = {
 }
 ],
 "video": {
-"youtubeId": "W8JSMdlUukg",
+"youtubeId": "6KDVrLbIYuo",
 "caption": "Hide and Run! / 紹介動画"
 },
 "links": [
@@ -71,7 +71,7 @@ window.AQUART_CONTENT.gamesById["hide-and-run"] = {
 },
 {
 "label": "YouTubeで見る",
-"url": "https://youtu.be/W8JSMdlUukg"
+"url": "https://youtu.be/6KDVrLbIYuo"
 }
 ]
 };
