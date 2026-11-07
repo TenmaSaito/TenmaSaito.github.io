@@ -28,9 +28,10 @@ window.AQUART_CONTENT.gamesById["bakushoku-triangle"] = {
   "imageAlt": "爆食トライアングルのゲーム画面",
   "description": "台を傾けて主人公の球を転がし、ごはん・おかず・汁物を三角食べの順番で食べていくゲーム。順番を守りながら、どれだけたくさん食べられるかに挑みます。",
   "tools": [
-    "C++"
+    "C++",
+    "DirectX9"
   ],
-  "period": "2026/10（2週間）",
+  "period": "2026/10/1 ～ 2026/10/16",
   "team": "",
   "detail": "台を傾けて球を転がし、画面に表示される順番どおりに「ごはん・おかず・汁物」を三角食べで食べていくゲームです。球の回転はクォータニオンで再現し、台の傾き方によって転がる方向やスピードが変化します。UIの共通モチーフは「牙に食べられる」演出で、画面遷移や食べる場面にも牙が登場します。食べた量はランキングで競え、ランキング用のサーバーもC++で自作しています。",
   "screenshots": [
@@ -55,10 +56,19 @@ window.AQUART_CONTENT.gamesById["bakushoku-triangle"] = {
       "caption": "ランキング画面（1位〜5位のスコア一覧）"
     }
   ],
+  "video": {
+    "youtubeId": "234jZFEQvPc",
+    "thumbnail": "https://i.ytimg.com/vi/234jZFEQvPc/hqdefault.jpg",
+    "caption": "爆食トライアングル / プレイ動画"
+  },
   "links": [
     {
       "label": "作品データ",
       "url": "https://drive.google.com/drive/folders/1pqT5wFmQTVGCI4qICJ8v2wVvZwriyOE8"
+    },
+    {
+      "label": "YouTubeで見る",
+      "url": "https://youtu.be/234jZFEQvPc"
     }
   ]
 };
