@@ -108,7 +108,7 @@
     // バージョンごとに JS / WASM / data を揃え、古いページのキャッシュと混在させない。
     locateFile: function (file, prefix) {
       if (file === 'racegame.wasm' || file === 'racegame.data') {
-        return 'revisions/20261106-pause-menu/' + file;
+        return 'revisions/20261106-transitions/' + file;
       }
       return prefix + file;
     },
@@ -160,7 +160,7 @@
     });
   })();
 </script>
-<script async src="revisions/20261106-pause-menu/racegame.js"></script>
+<script async src="revisions/20261106-transitions/racegame.js"></script>
 <script>
 // 音声の状態表示。自動再生制限の解除 (クリック・キー・タッチ・パッドで
 // AudioContext を再開) とタブ切替時の一時停止はゲーム本体 (audio.cpp) が
