@@ -35,6 +35,12 @@ window.AQUART_CONTENT.profile = {
   "brand": "好きな言葉は「ふっかつのじゅもん」。何度くじけそうになっても、何度だってふっかつして挑戦していきます。",
   "email": "251315@st.yoshida-g.ac.jp",
   "github": "https://github.com/TenmaSaito",
+
+  // 自己紹介に埋め込む YouTube Short です。youtubeId は、動画URLの「shorts/」の後ろにある文字列です。
+  "dailyVideo": {
+    "youtubeId": "EYfrTaqMPKM",
+    "caption": "齊藤天眞の日常"
+  },
   "chips": [
     "C / C++（1年半）",
     "C#（1年）",
